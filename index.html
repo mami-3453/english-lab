@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Lab | Learn English</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>ENGLISH<span>LAB</span></h2>
+
+       
+<nav>
+    <a href="#" class="active">⌂ Dashboard</a>
+    <a href="#word-section">📚 Vocabulary</a>
+    <a href="#sentenceGame">✍️ Sentence Challenge</a>
+    <a href="#">🎮 Word Games</a>
+    <a href="#">🤖 AI Teacher</a>
+    <a href="#">📊 My Progress</a>
+</nav>
+
+        <div class="level">
+            <p>YOUR LEVEL</p>
+            <h3>A2 - B1</h3>
+            <span>Goal: B2</span>
+        </div>
+    </div>
+
+    <main>
+        <header>
+            <div>
+                <h1>Welcome to English Lab!</h1>
+                <p>Let's improve your English today.</p>
+            </div>
+            <div class="profile">👤 English Learner</div>
+        </header>
+
+        <section class="cards">
+            <div class="card">
+                <p>Words Learned</p>
+                <h2 id="wordCount">0</h2>
+            </div>
+            <div class="card">
+                <p>Daily Goal</p>
+                <h2>10 Words</h2>
+            </div>
+            <div class="card">
+                <p>Current Level</p>
+                <h2>A2 - B1</h2>
+            </div>
+        </section>
+
+    <section class="word-section" id="word-section">
+            <h2>Word of the Day</h2>
+
+            <div class="word-card">
+                <span class="tag">B1 LEVEL</span>
+                <h1>Improve</h1>
+                <h3>Geliştirmek, iyileştirmek</h3>
+                <p>"I want to improve my English."</p>
+                <button id="learnBtn">I Learned This Word ✓</button>
+            </div>
+        </section>
+
+        
+
+<section class="vocabulary-section" id="vocabulary">
+
+    <div class="vocab-header">
+        <div>
+            <h2>Vocabulary Library</h2>
+            <p>Discover new words and improve your English.</p>
+        </div>
+        <div class="vocab-count">
+            <span id="learnedCount">0</span> / 30 Learned
+        </div>
+    </div>
+
+    <input
+        type="text"
+        id="searchWord"
+        placeholder="Search English or Turkish words..."
+    >
+
+    <div class="vocab-filters">
+        <button onclick="filterWords('ALL')">All Words</button>
+        <button onclick="filterWords('A2')">A2 Level</button>
+        <button onclick="filterWords('B1')">B1 Level</button>
+        <button onclick="filterWords('LEARNED')">Learned</button>
+    </div>
+
+    <div id="vocabularyList" class="vocabulary-list"></div>
+
+</section>
+
+        <section class="game-section" id="sentenceGame">
+    <h2>Sentence Challenge</h2>
+    <p>Complete the sentences and test your English!</p>
+
+    <div class="game-modes" id="gameModes">
+        <button onclick="startGame('timed')">
+            ⏱ Timed Mode
+            <small>15 seconds per question</small>
+        </button>
+
+        <button onclick="startGame('practice')">
+            📚 Practice Mode
+            <small>No time limit</small>
+        </button>
+    </div>
+
+    <div id="quizArea" class="quiz-area" hidden>
+        <div class="quiz-top">
+            <span id="questionNumber">Question 1/10</span>
+            <span id="score">Score: 0</span>
+        </div>
+
+        <div id="timerBox" class="timer-box" hidden>
+            Time: <span id="timer">15</span>s
+        </div>
+
+        <span id="questionLevel" class="tag">A2 LEVEL</span>
+
+        <h2>Complete the sentence:</h2>
+        <div id="sentence" class="sentence"></div>
+
+        <div id="options" class="options"></div>
+
+        <div id="feedback" class="feedback"></div>
+
+        <button id="nextBtn" onclick="nextQuestion()" hidden>
+            Next Question →
+        </button>
+    </div>
+
+    <div id="resultArea" class="result-area" hidden>
+        <h2>Game Completed!</h2>
+        <h1 id="finalScore">0/100</h1>
+        <p id="resultMessage"></p>
+        <button onclick="restartGame()">Play Again</button>
+        <button onclick="backToModes()">Main Menu</button>
+    </div>
+</section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
